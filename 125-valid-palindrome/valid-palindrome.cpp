@@ -2,7 +2,7 @@
 class Solution {
 public:
     bool isPalindrome(string s) {
-        int st = 0, end = s.length() - 1;
+        int st = 0, end = s.size() - 1;
 
         while (st < end) {
 
