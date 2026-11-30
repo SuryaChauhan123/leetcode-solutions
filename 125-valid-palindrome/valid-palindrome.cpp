@@ -8,9 +8,11 @@ public:
 
             if (!isalnum(s[st])) {
                 st++;
+                continue;
             }
             else if (!isalnum(s[end])) {
                 end--;
+                continue;
             }
             else {
                 if (tolower(s[st]) != tolower(s[end])) {
